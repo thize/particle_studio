@@ -2,6 +2,9 @@ part of particle_studio;
 
 /// What the emitter knows when a particle is born; used by the arc modes.
 class PdEmitContext {
+  /// Creates a reusable context at the start of emission.
+  PdEmitContext();
+
   /// Seconds since the system started emitting.
   double time = 0;
 

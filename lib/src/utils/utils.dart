@@ -1,7 +1,7 @@
 part of particle_studio;
 
 /// Numeric, geometry and noise helpers for particle simulation.
-class ParticleUtils {
+abstract final class ParticleUtils {
   /// Converts degrees to radians.
   static double toRadians(double degrees) => degrees * (pi / 180.0);
 

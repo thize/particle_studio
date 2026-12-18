@@ -38,6 +38,11 @@ final Object? _goldenSkip =
     ? null
     : 'goldens are generated on the golden platform (fvm Flutter 3.50.1)';
 
+// Keep exact comparisons on both local and hosted macOS renderers.
+const _folder = bool.fromEnvironment('HOSTED_MACOS_GOLDENS')
+    ? 'goldens/macos-runner'
+    : 'goldens';
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
@@ -76,7 +81,7 @@ void main() {
 
     await expectLater(
       find.byKey(boundary),
-      matchesGoldenFile('goldens/editor_wide.png'),
+      matchesGoldenFile('$_folder/editor_wide.png'),
     );
     await _dispose(tester);
   }, skip: _goldenSkip != null);
@@ -101,7 +106,7 @@ void main() {
     await _freeze(tester);
     await expectLater(
       find.byKey(boundary),
-      matchesGoldenFile('goldens/editor_narrow.png'),
+      matchesGoldenFile('$_folder/editor_narrow.png'),
     );
     await _dispose(tester);
   }, skip: _goldenSkip != null);

@@ -113,7 +113,7 @@ enum EaseType {
 }
 
 /// Quick helper to create common ease curves
-class Ease {
+abstract final class Ease {
   /// Constant rate of change.
   static const linear = EaseCurve(EaseType.linear);
 

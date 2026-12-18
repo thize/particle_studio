@@ -16,7 +16,7 @@ flutter test
 (cd example && flutter build web --release --base-href /particle_studio/)
 ```
 
-Editor golden comparisons run on macOS. Inspect any changed pixels before updating a baseline. For rendering bugs include the device, renderer, pixel ratio, asset dimensions and random seed.
+Editor golden comparisons run on macOS. The hosted macOS runner uses its own pixel references with `--dart-define=HOSTED_MACOS_GOLDENS=true`. Linux uses a dedicated reference for the fountain. All comparisons are exact. Inspect any changed pixels before updating a baseline. For rendering bugs include the device, renderer, pixel ratio, asset dimensions and random seed.
 
 ## Measuring performance
 

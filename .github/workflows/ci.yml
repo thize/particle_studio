@@ -25,7 +25,7 @@ jobs:
         working-directory: example
       - run: dart format --output=none --set-exit-if-changed lib test example/lib example/test
       - run: dart analyze --fatal-infos
-      - run: flutter test
+      - run: flutter test --dart-define=HOSTED_MACOS_GOLDENS=${{ runner.os == 'macOS' }}
       - run: flutter test
         working-directory: example
       - name: Save visual test differences

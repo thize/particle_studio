@@ -4,6 +4,9 @@ part of particle_studio;
 /// in px, and the scale that draws it at the particle's size. Reused per
 /// particle (no allocation per frame).
 class SpriteFrame {
+  /// Creates a mutable frame for a sprite sheet lookup.
+  SpriteFrame();
+
   /// Source rectangle left edge in texture pixels.
   double left = 0;
 

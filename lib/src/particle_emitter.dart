@@ -36,6 +36,9 @@ class _SystemState {
 /// The repaint signal of a [ParticleEmitter]. [ChangeNotifier.notifyListeners]
 /// is protected, so the emitter repaints through [repaint].
 class ParticleEmitterNotifier extends ChangeNotifier {
+  /// Creates a notifier that requests repaints from particle painters.
+  ParticleEmitterNotifier();
+
   /// Requests a paint from listeners without rebuilding the widget.
   void repaint() => notifyListeners();
 }

@@ -1,3 +1,4 @@
+import 'dart:io' show Platform;
 import 'dart:ui' as ui;
 
 import 'package:flutter_test/flutter_test.dart';
@@ -82,9 +83,13 @@ void main() {
         ..simulate(Duration(milliseconds: atMs));
       await tester.pump();
 
+      // The Linux rasterizer rounds one channel differently on fountain.
+      final folder = Platform.isLinux && entry.key == 'fountain'
+          ? 'goldens/linux'
+          : 'goldens';
       await expectLater(
         find.byKey(boundary),
-        matchesGoldenFile('goldens/${entry.key}.png'),
+        matchesGoldenFile('$folder/${entry.key}.png'),
       );
       await tester.pumpWidget(const SizedBox());
     });
