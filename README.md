@@ -37,17 +37,19 @@ Use the grid button to choose from 17 scenes. Press **R** to replay, **H** to hi
 
 ## Quick start
 
-For a local checkout, point your app at the package directory. Adjust the path to match your layout.
+Install the current GitHub version from your Flutter app directory.
 
-```yaml
-dependencies:
-  particle_studio:
-    path: ../particle_studio
+```sh
+flutter pub add particle_studio --git-url=https://github.com/thize/particle_studio.git
 ```
 
-<!-- Replace the local dependency instructions with flutter pub add particle_studio when 0.1.0 is available on pub.dev. -->
+Once version 0.1.0 is available on pub.dev, use the registry instead.
 
-Run `flutter pub get`, then try this complete app. The fountain uses the built-in circle texture.
+```sh
+flutter pub add particle_studio
+```
+
+Try this complete app. The fountain uses the built-in circle texture.
 
 ```dart
 import 'package:flutter/widgets.dart';
