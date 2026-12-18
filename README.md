@@ -1,4 +1,4 @@
-[![Particle Studio — a Flutter logo surrounded by yellow, pink and blue confetti](doc/media/cover.png)](https://thize.github.io/particle_studio/showcase.mp4)
+[![Particle Studio — a Flutter logo surrounded by yellow, pink and blue confetti](https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/cover.png)](https://thize.github.io/particle_studio/showcase.mp4)
 
 **[Watch the 30-second showcase](https://thize.github.io/particle_studio/showcase.mp4)** · 1080p · 60 fps · No audio
 
@@ -12,7 +12,7 @@
 
 Design a particle effect on a live Flutter canvas, tune its motion in the inspector, then copy the Dart into your app. Use a single widget for a button burst or layer several emitters for a firework that leaves a trail and explodes into sparks.
 
-<p align="center"><img src="doc/media/confetti.gif" width="32%" alt="Two confetti bursts falling under gravity"> <img src="doc/media/fireworks.gif" width="32%" alt="Fireworks exploding into trails of light"> <img src="doc/media/collect.gif" width="32%" alt="Coins following a moving counter with golden trails"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/confetti.gif" width="32%" alt="Two confetti bursts falling under gravity"> <img src="https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/fireworks.gif" width="32%" alt="Fireworks exploding into trails of light"> <img src="https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/collect.gif" width="32%" alt="Coins following a moving counter with golden trails"></p>
 
 **[Live demo](https://thize.github.io/particle_studio/)** · [Run locally](#run-the-showcase) · [Quick start](#quick-start) · [Visual editor](#visual-editor) · [Performance](#performance)
 
@@ -101,7 +101,7 @@ For playback controls, keep a `ParticleController` in your widget's state and pa
 
 ## Visual editor
 
-[![Editing an aurora in Particle Studio and exporting the configuration as Dart](doc/media/editor.gif)](doc/media/editor.png)
+[![Editing an aurora in Particle Studio and exporting the configuration as Dart](https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/editor.gif)](https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/editor.png)
 
 Use **Open editor** in the [example app](example/lib/main.dart), or embed the editor in a development route. The editor has its own import.
 
@@ -141,7 +141,7 @@ The [Unity Particle System modules](https://docs.unity3d.com/6000.0/Documentatio
 
 ## Performance
 
-<p align="center"><img src="doc/media/performance.gif" width="576" alt="Performance Playground running with 5,000, 10,000 and 20,000 live particles"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/performance.gif" width="576" alt="Performance Playground running with 5,000, 10,000 and 20,000 live particles"></p>
 
 [Watch the extended showcase](https://thize.github.io/particle_studio/showcase.mp4). At 0:13, the Performance Playground steps through 5,000, 10,000 and 20,000 live particles. The video was rendered offline. Its playback rate does not measure device performance.
 
