@@ -1,6 +1,6 @@
 # From a moving coin counter to Particle Studio
 
-[Watch the effect](https://thize.github.io/particle_studio/showcase.mp4) or [try the live demo](https://thize.github.io/particle_studio/). Choose **Collect to Target**, press **Collect** and drag the counter while the coins are in flight.
+[Watch the effect](https://thize.github.io/particle_studio/showcase.mp4) or [try the live demo](https://thize.github.io/particle_studio/). Choose **Collect to Target**, press **Collect** and watch the counter bounce on arrival. The video shows a separate take with a moving target.
 
 I built the original particle system for a Flutter game. An earlier version powered effects in Magic Sort, which reached over one million downloads across mobile platforms. The game is listed on [iOS](https://apps.apple.com/us/app/magic-sort-water-sort-puzzle/id6481261917) and [Android](https://play.google.com/store/apps/details?id=com.blu.wsp). The download count describes the game. The measurements below come from the open-source engine.
 
@@ -8,7 +8,7 @@ I built the original particle system for a Flutter game. An earlier version powe
 
 A coin can sit still for a moment before it starts flying. My first attempt at a more visible trail solved one problem and introduced another. The streak appeared sooner, but it could also appear behind a stationary coin.
 
-I separated the point where the ribbon attaches to the sprite from the distance the coin has actually traveled. That lets the trail start behind the coin as it moves without inventing a path before takeoff. In the demo, move the target mid-flight and compare the same effect at 0% and 100% trail coverage.
+I separated the point where the ribbon attaches to the sprite from the distance the coin has actually traveled. That lets the trail start behind the coin as it moves without inventing a path before takeoff. In the demo, use the **Trails** slider to compare the same effect at 0% and 100% trail coverage.
 
 ![Spinning coins following a moving counter](media/collect.gif)
 
