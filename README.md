@@ -4,6 +4,7 @@
 
 # Particle Studio
 
+[![pub package](https://img.shields.io/pub/v/particle_studio.svg)](https://pub.dev/packages/particle_studio)
 [![CI](https://github.com/thize/particle_studio/actions/workflows/ci.yml/badge.svg)](https://github.com/thize/particle_studio/actions/workflows/ci.yml)
 [![Flutter](https://img.shields.io/badge/Flutter-2D_particles-02569B)](https://flutter.dev)
 ![Dart SDK](https://img.shields.io/badge/Dart-%5E3.8.0-0175C2)
@@ -37,13 +38,7 @@ Use the grid button to choose from 17 scenes. Press **R** to replay, **H** to hi
 
 ## Quick start
 
-Install the current GitHub version from your Flutter app directory.
-
-```sh
-flutter pub add particle_studio --git-url=https://github.com/thize/particle_studio.git
-```
-
-Once version 0.1.0 is available on pub.dev, use the registry instead.
+Run this command from your Flutter app directory.
 
 ```sh
 flutter pub add particle_studio
