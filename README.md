@@ -12,6 +12,8 @@
 
 Design a particle effect on a live Flutter canvas, tune its motion in the inspector, then copy the Dart into your app. Use a single widget for a button burst or layer several emitters for a firework that leaves a trail and explodes into sparks.
 
+An earlier version of the engine powered effects in **Magic Sort**, a Flutter game with **1M+ downloads** across [iOS](https://apps.apple.com/us/app/magic-sort-water-sort-puzzle/id6481261917) and [Android](https://play.google.com/store/apps/details?id=com.blu.wsp). [Read the engineering case study](https://github.com/thize/particle_studio/blob/main/doc/case-study.md).
+
 <p align="center"><img src="https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/confetti.gif" width="32%" alt="Two confetti bursts falling under gravity"> <img src="https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/fireworks.gif" width="32%" alt="Fireworks exploding into trails of light"> <img src="https://raw.githubusercontent.com/thize/particle_studio/v0.1.0/doc/media/collect.gif" width="32%" alt="Coins following a moving counter with golden trails"></p>
 
 **[Live demo](https://thize.github.io/particle_studio/)** · [Run locally](#run-the-showcase) · [Quick start](#quick-start) · [Visual editor](#visual-editor) · [Performance](#performance)
