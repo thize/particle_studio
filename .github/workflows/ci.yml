@@ -28,3 +28,11 @@ jobs:
       - run: flutter test
       - run: flutter test
         working-directory: example
+      - name: Save visual test differences
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: golden-diffs-${{ matrix.os }}
+          path: test/failures/
+          if-no-files-found: ignore
+          retention-days: 5
