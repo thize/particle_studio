@@ -1,0 +1,32 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    public_member_api_docs: true
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  errors:
+    sort_pub_dependencies: ignore
+    unused_element: ignore
+    always_use_package_imports: ignore
+    inference_failure_on_instance_creation: ignore
+    inference_failure_on_function_invocation: ignore
+    depend_on_referenced_packages: ignore
+    cascade_invocations: ignore
+    avoid_field_initializers_in_const_classes: ignore
+    lines_longer_than_80_chars: ignore
+    avoid_print: ignore
+    unused_element_parameter: ignore
+    avoid_positional_boolean_parameters: ignore
+    avoid_types_as_parameter_names: ignore
+    use_string_in_part_of_directives: ignore
+    sort_constructors_first: ignore
+    avoid_multiple_declarations_per_line: ignore
+    unnecessary_library_name: ignore
+  exclude:
+    - build/**
+    - windows/**

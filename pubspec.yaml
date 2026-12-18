@@ -1,0 +1,29 @@
+name: particle_studio
+description: A 2D particle engine and real-time visual editor for Flutter, with sprite animation, trails, sub-emitters and Dart code generation.
+version: 0.1.0
+repository: https://github.com/thize/particle_studio
+issue_tracker: https://github.com/thize/particle_studio/issues
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  vector_math: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assets/images/default.webp
+
+topics:
+  - animation
+  - particles
+  - visualization
+  - game
+  - effects

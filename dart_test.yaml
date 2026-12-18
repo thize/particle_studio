@@ -1,0 +1,4 @@
+tags:
+  golden:
+    # Editor goldens: compared on macOS by default (GOLDEN_PLATFORM overrides it), see
+    # test/particle_editor_golden_test.dart. `--exclude-tags golden` skips them.
